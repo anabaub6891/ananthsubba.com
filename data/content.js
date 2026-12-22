@@ -59,6 +59,10 @@ window.SITE_CONTENT = {
       linkLabel: "View full resume →",
       points: [
         {
+          lead: "Western Sydney Local Health District (WSLHD)",
+          text: "Consumer Representative (Nov 2026–Present). Providing feedback on the new Rouse Hill Hospital construction project across accessibility, patient safety, and privacy.",
+        },
+        {
           lead: "SpaceAge Labs (acquired by Gradiant)",
           text: "Co-Founder & CTO (2016–2023). Built the remoteEye IoT/AI hardware and SaaS platform used by water utilities across Singapore, the US, and the UK; grew the engineering team from 1 to 25.",
         },
@@ -86,8 +90,8 @@ window.SITE_CONTENT = {
           text: "Using Tobii Dynavox eye-gaze technology to write, collaborate, and stay active professionally.",
         },
         {
-          lead: "Advocacy & Sharing",
-          text: "Recording honest reflections, audio notes, and practical lessons for patients, carers, and builders.",
+          lead: "MND Australia — Lived Experience Network",
+          text: "Volunteer (2025–Present), reviewing research papers, website modifications, and articles/blog posts.",
         },
       ],
     },
@@ -153,6 +157,36 @@ window.SITE_CONTENT = {
   },
 
   workExperience: [
+    {
+      id: "role-wslhd",
+      role: "Consumer Representative",
+      company: "Western Sydney Local Health District (WSLHD)",
+      location: "Western Sydney, NSW",
+      period: "Nov 2026 – Present",
+      focus: "Advisory",
+      summary:
+        "Contributing patient and lived-experience feedback on the new Rouse Hill Hospital construction project.",
+      highlights: [
+        "Providing consumer perspective on accessibility across hospital design and patient spaces.",
+        "Reviewing proposals through the lens of patient safety, dignity, and privacy.",
+      ],
+      tags: ["Consumer Representative", "Accessibility", "Patient Safety", "Privacy", "Rouse Hill Hospital"],
+    },
+    {
+      id: "role-mnd-au",
+      role: "Lived Experience Network Volunteer",
+      company: "MND Australia",
+      location: "Australia",
+      period: "2025 – Present",
+      focus: "Advisory",
+      summary:
+        "Supporting MND Australia's Lived Experience Network by bringing firsthand perspective to research, communications, and digital updates.",
+      highlights: [
+        "Reviewing research papers from a lived-experience perspective.",
+        "Providing feedback on website modifications, accessibility, and articles/blog posts.",
+      ],
+      tags: ["MND Australia", "Lived Experience", "Research Review", "Website Accessibility"],
+    },
     {
       id: "role-1",
       role: "Co-Founder & Chief Technology Officer (CTO)",
@@ -325,11 +359,18 @@ window.SITE_CONTENT = {
         voiceNoteId: "vn-welcome",
       },
       {
-        date: "Today",
-        title: "Advocacy, advisory & sharing openly",
+        date: "2025 – Present",
+        title: "Volunteer, MND Australia Lived Experience Network",
+        category: "Advocacy",
+        body:
+          "Contributing lived experience for the past year by reviewing research papers, website modifications, and articles/blog posts.",
+      },
+      {
+        date: "Nov 2026 – Present",
+        title: "Consumer Representative, Western Sydney Local Health District (WSLHD)",
         category: "Now",
         body:
-          "Living in Australia, sharing my career and MND experience here, advocating for assistive technology, and staying open to meaningful part-time collaborations.",
+          "Providing feedback on the new Rouse Hill Hospital construction project, focusing on accessibility, patient safety, and privacy.",
       },
     ],
   },
