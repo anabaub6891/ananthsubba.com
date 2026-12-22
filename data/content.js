@@ -32,18 +32,24 @@ window.SITE_CONTENT = {
     roleLine: "Technology Entrepreneur · Ex-CTO · Assistive Tech Advocate",
     intro:
       "Technology entrepreneur and former CTO with 15+ years building embedded systems, wireless products, and cloud IoT platforms. Co-founded SpaceAge Labs (acquired by Gradiant in 2023). Diagnosed with MND/ALS in 2022 and quadriplegic since 2024, I continue to contribute using assistive eye-gaze technology (Tobii Dynavox).",
-    statusNote: "Reach out via Email or LinkedIn for part-time advisory, mentoring, or MND community conversations.",
+    statusNote: "Reach out via Email, LinkedIn, or Instagram for part-time advisory, mentoring, or MND community conversations.",
     heroImage: "assets/ananth-subba.jpg",
     heroImageAlt: "Portrait photo of Ananth Subba smiling warmly.",
-    email: "your-email@example.com",
+    email: "ananth.salsg@gmail.com",
     linkedinUrl:
       "https://www.linkedin.com/in/ananth-subba-20398b4b?utm_source=share_via&utm_content=profile&utm_medium=member_ios",
+    instagramUrl:
+      "https://www.instagram.com/ananth.subba?cnvx=MWE3dHZic3dwbmRzbg%3D%3D&utm_source=qr",
     welcomeAudioId: "vn-welcome",
     resumePdfUrl: "",
     socials: [
       {
         label: "LinkedIn",
         url: "https://www.linkedin.com/in/ananth-subba-20398b4b?utm_source=share_via&utm_content=profile&utm_medium=member_ios",
+      },
+      {
+        label: "Instagram",
+        url: "https://www.instagram.com/ananth.subba?cnvx=MWE3dHZic3dwbmRzbg%3D%3D&utm_source=qr",
       },
     ],
   },
@@ -90,8 +96,6 @@ window.SITE_CONTENT = {
     },
     {
       heading: "Areas of Interest",
-      linkTab: "media",
-      linkLabel: "Audio & video →",
       points: [
         {
           lead: "Assistive Technology",
@@ -118,7 +122,7 @@ window.SITE_CONTENT = {
         },
         {
           lead: "Get in Touch",
-          text: "Message me on LinkedIn or send an email — I read every note and reply at a comfortable pace.",
+          text: "Message me on LinkedIn, Instagram, or email — I read every note and reply at a comfortable pace.",
         },
       ],
     },
@@ -404,7 +408,7 @@ window.SITE_CONTENT = {
     heading: "Connect",
     lead:
       "Open to part-time advisory conversations, mentoring founders, assistive-technology collaborations, and connecting with the MND community.",
-    responseNote: "Please update profile.email in data/content.js with your preferred email address.",
+    responseNote: "I read every message and reply at a comfortable pace.",
   },
 
   footerNote:

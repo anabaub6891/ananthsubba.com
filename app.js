@@ -20,7 +20,7 @@
     return;
   }
 
-  const VALID_TABS = ["home", "experience", "journey", "media", "journal", "advocacy", "contact"];
+  const VALID_TABS = ["home", "experience", "journey", "contact"];
   const STORAGE_KEY = "ananth-site-a11y-prefs";
   const SPEED_OPTIONS = [0.75, 1, 1.25, 1.5];
 
@@ -172,6 +172,10 @@
     document.getElementById("home-role").textContent = `${profile.roleLine} · ${profile.location}`;
     document.getElementById("home-bio").textContent = profile.intro;
     document.getElementById("home-linkedin-link").href = profile.linkedinUrl;
+    const homeIg = document.getElementById("home-instagram-link");
+    if (homeIg && profile.instagramUrl) {
+      homeIg.href = profile.instagramUrl;
+    }
 
     const welcomeNote = CONTENT.voiceNotes.find((n) => n.id === profile.welcomeAudioId) || CONTENT.voiceNotes[0];
     if (welcomeNote) {
@@ -971,10 +975,10 @@
       }
     });
 
-    // Hash routing support
+    // Hash routing support (hidden/unknown hashes fall back to home)
     window.addEventListener("hashchange", () => {
       const target = window.location.hash.replace("#", "").toLowerCase();
-      if (VALID_TABS.includes(target)) setActiveTab(target, false);
+      setActiveTab(VALID_TABS.includes(target) ? target : "home", false);
     });
 
     // Escape closes modals, panels & mobile nav
