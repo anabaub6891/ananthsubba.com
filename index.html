@@ -1,0 +1,535 @@
+<!DOCTYPE html>
+<html lang="en-AU" data-text-size="default" data-contrast="warm" data-motion="standard" data-targets="standard">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ananth Subba — Resume, Work Experience &amp; MND Journey</title>
+  <meta
+    name="description"
+    content="Technology entrepreneur, Ex-CTO &amp; Co-Founder of SpaceAge Labs (acquired by Gradiant). Sharing my career, resume, voice note, and journey living with Motor Neurone Disease (MND/ALS)."
+  />
+  <meta property="og:title" content="Ananth Subba — Resume, Work Experience &amp; MND Journey" />
+  <meta property="og:url" content="https://www.ananthsubba.com/" />
+  <link rel="canonical" href="https://www.ananthsubba.com/" />
+  <meta
+    property="og:description"
+    content="Personal site sharing my career, resume, uploaded audio message, and journey living with MND/ALS."
+  />
+  <meta property="og:type" content="website" />
+  <meta name="theme-color" content="#FAF7F2" />
+  <link
+    rel="icon"
+    type="image/svg+xml"
+    href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='32' fill='%23FAF7F2' stroke='%23231F1B' stroke-width='3'/%3E%3Ccircle cx='32' cy='32' r='10' fill='%238F4A2E'/%3E%3C/svg%3E"
+  />
+
+  <!-- Editorial & Accessible Typography -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400;1,6..72,500&family=Source+Sans+3:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <!-- Dismissible Notice Banner (only visible when showTemplateBanner: true) -->
+  <div id="template-banner" class="template-banner" role="region" aria-label="Site notice" hidden>
+    <div class="container template-banner__inner">
+      <p class="template-banner__text">
+        Edit details, email, transcripts, and additional updates in <code>data/content.js</code>.
+      </p>
+      <button type="button" id="dismiss-banner-btn" class="template-banner__close" aria-label="Dismiss notice">
+        Dismiss
+      </button>
+    </div>
+  </div>
+
+  <!-- Site Header with Clean Tab Navigation -->
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <a href="#home" class="brand" data-tab-link="home" aria-label="Ananth Subba home">
+        <span class="brand__monogram" id="brand-monogram" aria-hidden="true">AS</span>
+        <span class="brand__name" id="brand-name">Ananth Subba</span>
+      </a>
+
+      <nav class="site-nav" id="site-nav" aria-label="Primary tabs">
+        <a href="#home" class="nav-link" data-tab-link="home" aria-current="page">Home</a>
+        <a href="#experience" class="nav-link" data-tab-link="experience">Experience</a>
+        <a href="#journey" class="nav-link" data-tab-link="journey">MND Journey</a>
+        <a href="#media" class="nav-link" data-tab-link="media">Audio &amp; Video</a>
+        <a href="#journal" class="nav-link" data-tab-link="journal">Journal</a>
+        <a href="#advocacy" class="nav-link" data-tab-link="advocacy">Advocacy</a>
+        <a href="#contact" class="nav-link" data-tab-link="contact">Contact</a>
+      </nav>
+
+      <div class="header-actions">
+        <button
+          type="button"
+          id="a11y-toggle-btn"
+          class="a11y-trigger"
+          aria-expanded="false"
+          aria-controls="a11y-panel"
+          aria-label="Reading Options"
+        >
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="12" cy="4.5" r="1.8"></circle>
+            <path d="M5 9.5h14"></path>
+            <path d="M12 9.5v4.5"></path>
+            <path d="m9.5 20 2.5-6 2.5 6"></path>
+          </svg>
+          <span class="a11y-trigger__label">Reading Options</span>
+        </button>
+
+        <button
+          type="button"
+          id="mobile-menu-btn"
+          class="mobile-menu-btn"
+          aria-expanded="false"
+          aria-controls="mobile-nav"
+          aria-label="Open navigation menu"
+        >
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round">
+            <line x1="4" y1="7" x2="20" y2="7"></line>
+            <line x1="4" y1="12" x2="20" y2="12"></line>
+            <line x1="4" y1="17" x2="20" y2="17"></line>
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Accessible Reading Options Panel (eye-gaze / Tobii Dynavox friendly) -->
+    <div id="a11y-panel" class="a11y-panel" role="region" aria-label="Reading and accessibility settings" hidden>
+      <div class="container a11y-panel__inner">
+        <div class="a11y-panel__intro">
+          <h2 class="a11y-panel__title">Reading &amp; Accessibility Options</h2>
+          <p class="a11y-panel__desc">Adjust text size, contrast, motion, and click/eye-gaze target size. Saved on this device.</p>
+        </div>
+
+        <div class="a11y-controls">
+          <fieldset class="a11y-group">
+            <legend class="a11y-group__label">Text size</legend>
+            <div class="segmented" role="radiogroup" aria-label="Text size">
+              <button type="button" class="segmented__btn" data-setting="textSize" data-value="default" aria-pressed="true">Normal</button>
+              <button type="button" class="segmented__btn" data-setting="textSize" data-value="large" aria-pressed="false">Large</button>
+              <button type="button" class="segmented__btn" data-setting="textSize" data-value="larger" aria-pressed="false">Larger</button>
+            </div>
+          </fieldset>
+
+          <fieldset class="a11y-group">
+            <legend class="a11y-group__label">Contrast</legend>
+            <div class="segmented" role="radiogroup" aria-label="Contrast theme">
+              <button type="button" class="segmented__btn" data-setting="contrast" data-value="warm" aria-pressed="true">Warm</button>
+              <button type="button" class="segmented__btn" data-setting="contrast" data-value="high" aria-pressed="false">High Contrast</button>
+            </div>
+          </fieldset>
+
+          <fieldset class="a11y-group">
+            <legend class="a11y-group__label">Motion</legend>
+            <div class="segmented" role="radiogroup" aria-label="Motion preference">
+              <button type="button" class="segmented__btn" data-setting="motion" data-value="standard" aria-pressed="true">Standard</button>
+              <button type="button" class="segmented__btn" data-setting="motion" data-value="calm" aria-pressed="false">Calm</button>
+            </div>
+          </fieldset>
+
+          <fieldset class="a11y-group">
+            <legend class="a11y-group__label">Click &amp; eye-gaze targets</legend>
+            <div class="segmented" role="radiogroup" aria-label="Target size">
+              <button type="button" class="segmented__btn" data-setting="targets" data-value="standard" aria-pressed="true">Standard</button>
+              <button type="button" class="segmented__btn" data-setting="targets" data-value="large" aria-pressed="false">Large</button>
+            </div>
+          </fieldset>
+        </div>
+
+        <div class="a11y-panel__footer">
+          <button type="button" id="a11y-reset-btn" class="text-btn">Reset to defaults</button>
+          <button type="button" id="a11y-close-btn" class="btn btn--secondary btn--sm">Done</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <nav id="mobile-nav" class="mobile-nav" aria-label="Mobile tabs" hidden>
+      <div class="container mobile-nav__inner">
+        <a href="#home" class="mobile-nav__link" data-tab-link="home">Home</a>
+        <a href="#experience" class="mobile-nav__link" data-tab-link="experience">Experience</a>
+        <a href="#journey" class="mobile-nav__link" data-tab-link="journey">MND Journey</a>
+        <a href="#media" class="mobile-nav__link" data-tab-link="media">Audio &amp; Video</a>
+        <a href="#journal" class="mobile-nav__link" data-tab-link="journal">Journal</a>
+        <a href="#advocacy" class="mobile-nav__link" data-tab-link="advocacy">Advocacy</a>
+        <a href="#contact" class="mobile-nav__link" data-tab-link="contact">Contact</a>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main-content">
+    <!-- ====================================================================
+         TAB 1: HOME — Simple, personal, focused layout (inspired by deepakpitta.com)
+         Compact portrait · Links · Real uploaded audio button · 4 clear headings
+         ==================================================================== -->
+    <section id="tab-home" class="tab-panel home-panel" data-tab-panel="home" aria-label="Home">
+      <div class="container home-container">
+        <div class="home-profile">
+          <img
+            id="home-avatar"
+            class="home-avatar"
+            src="assets/ananth-subba.jpg"
+            alt="Portrait photo of Ananth Subba smiling warmly."
+            width="124"
+            height="124"
+          />
+          <div class="home-profile__info">
+            <h1 class="home-name" id="home-name">Ananth Subba</h1>
+            <p class="home-role" id="home-role"></p>
+            <div class="home-links" id="home-links" aria-label="Direct links">
+              <a href="#contact" class="home-link" data-tab-link="contact">Email</a>
+              <span class="home-link-sep" aria-hidden="true">·</span>
+              <a
+                href="https://www.linkedin.com/in/ananth-subba-20398b4b?utm_source=share_via&utm_content=profile&utm_medium=member_ios"
+                class="home-link"
+                id="home-linkedin-link"
+                target="_blank"
+                rel="noopener noreferrer"
+              >LinkedIn</a>
+            </div>
+          </div>
+        </div>
+
+        <p class="home-bio" id="home-bio"></p>
+
+        <!-- Primary Play Audio Control (plays uploaded Drive audio) -->
+        <div class="home-audio-bar" role="region" aria-label="Personal audio message">
+          <button type="button" class="btn btn--primary home-audio-btn" id="home-play-audio-btn" aria-label="Play my audio message">
+            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true" fill="currentColor">
+              <path d="M8 5.5v13l11-6.5-11-6.5z"></path>
+            </svg>
+            <span id="home-play-audio-label">Play Audio</span>
+          </button>
+          <div class="home-audio-progress">
+            <div class="home-audio-progress__top">
+              <span class="home-audio-title" id="home-audio-title">Personal Audio Message</span>
+              <span class="time-label" id="home-audio-time">0:00 / 1:21</span>
+            </div>
+            <input
+              type="range"
+              id="home-audio-slider"
+              class="audio-slider"
+              min="0"
+              max="100"
+              value="0"
+              aria-label="Seek personal audio message"
+            />
+          </div>
+        </div>
+
+        <!-- 4 Clean, Scannable Headings -->
+        <div class="home-sections" id="home-sections"></div>
+      </div>
+    </section>
+
+    <!-- Print-only Resume Header -->
+    <section class="print-header" aria-hidden="true">
+      <h1 id="print-name"></h1>
+      <p id="print-role"></p>
+      <p id="print-meta"></p>
+    </section>
+
+    <!-- ====================================================================
+         TAB 2: WORK EXPERIENCE & RESUME
+         ==================================================================== -->
+    <section id="tab-experience" class="tab-panel section" data-tab-panel="experience" hidden>
+      <div class="container">
+        <div class="section-header section-header--split">
+          <div>
+            <p class="eyebrow">Career &amp; Resume</p>
+            <h2 class="section-title" id="resume-heading">Resume &amp; Background</h2>
+            <p class="section-lead" id="resume-lead"></p>
+          </div>
+          <div class="section-header__aside no-print">
+            <button type="button" class="btn btn--secondary" id="print-resume-btn">
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 3v12"></path>
+                <path d="m7 10 5 5 5-5"></path>
+                <path d="M5 21h14"></path>
+              </svg>
+              <span id="print-resume-label">Print / Save PDF</span>
+            </button>
+          </div>
+        </div>
+
+        <div class="resume-statement">
+          <p id="resume-statement"></p>
+        </div>
+
+        <div class="filter-bar no-print" role="group" aria-label="Filter work experience by focus area" id="experience-filters"></div>
+        <div class="timeline" id="experience-timeline"></div>
+
+        <div class="resume-extras">
+          <div class="skills-section">
+            <h3 class="subsection-title">Core Capabilities</h3>
+            <div class="skills-grid" id="skills-grid"></div>
+          </div>
+
+          <div class="edu-awards-grid">
+            <div>
+              <h3 class="subsection-title">Education &amp; Credentials</h3>
+              <ul class="clean-list" id="education-list"></ul>
+            </div>
+            <div>
+              <h3 class="subsection-title">Highlights &amp; Recognition</h3>
+              <ul class="clean-list awards-list" id="awards-list"></ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         TAB 3: MND JOURNEY
+         ==================================================================== -->
+    <section id="tab-journey" class="tab-panel section no-print" data-tab-panel="journey" hidden>
+      <div class="container">
+        <div class="section-header">
+          <p class="eyebrow">Personal Story</p>
+          <h2 class="section-title" id="journey-heading">My MND Journey</h2>
+          <p class="section-lead" id="journey-lead"></p>
+        </div>
+
+        <figure class="journey-banner">
+          <div class="journey-banner__frame">
+            <img id="journey-banner-image" src="assets/journey-horizon.jpg" alt="" />
+          </div>
+          <figcaption class="journey-banner__caption" id="journey-banner-caption"></figcaption>
+        </figure>
+
+        <blockquote class="pull-quote" id="journey-quote"></blockquote>
+
+        <div class="journey-timeline" id="journey-timeline"></div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         TAB 4: AUDIO & VIDEO
+         ==================================================================== -->
+    <section id="tab-media" class="tab-panel section no-print" data-tab-panel="media" hidden>
+      <div class="container">
+        <div class="section-header">
+          <p class="eyebrow">Voice &amp; Video</p>
+          <h2 class="section-title">Audio &amp; Videos</h2>
+          <p class="section-lead">
+            Uploaded audio recordings, reflections, and video slots — each paired with a written transcript for accessibility.
+          </p>
+        </div>
+
+        <div class="media-block">
+          <div class="media-block__head">
+            <h3 class="subsection-title">Audio Notes</h3>
+            <p class="media-block__note">Supports MP3, M4A, or WAV files with adjustable speed and transcripts.</p>
+          </div>
+          <div class="voice-notes-list" id="voice-notes-list"></div>
+        </div>
+
+        <div class="media-block media-block--spaced">
+          <div class="media-block__head">
+            <h3 class="subsection-title">Videos &amp; Talks</h3>
+            <p class="media-block__note">Supports local MP4/WebM videos (with captions) as well as YouTube and Vimeo links.</p>
+          </div>
+          <div class="video-grid" id="video-grid"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         TAB 5: JOURNAL
+         ==================================================================== -->
+    <section id="tab-journal" class="tab-panel section no-print" data-tab-panel="journal" hidden>
+      <div class="container">
+        <div class="section-header">
+          <p class="eyebrow">Updates</p>
+          <h2 class="section-title">Journal &amp; Reflections</h2>
+          <p class="section-lead">Short notes on life, MND adaptation, assistive technology, and work.</p>
+        </div>
+
+        <div class="filter-bar" role="group" aria-label="Filter journal entries" id="journal-filters"></div>
+        <div class="journal-list" id="journal-list"></div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         TAB 6: ADVOCACY
+         ==================================================================== -->
+    <section id="tab-advocacy" class="tab-panel section no-print" data-tab-panel="advocacy" hidden>
+      <div class="container">
+        <div class="section-header">
+          <p class="eyebrow">Community &amp; Awareness</p>
+          <h2 class="section-title" id="advocacy-heading">Advocacy &amp; How to Help</h2>
+          <p class="section-lead" id="advocacy-lead"></p>
+        </div>
+
+        <div class="fundraiser-card" id="fundraiser-card"></div>
+        <div class="orgs-grid" id="orgs-grid"></div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         TAB 7: CONTACT
+         ==================================================================== -->
+    <section id="tab-contact" class="tab-panel section no-print" data-tab-panel="contact" hidden>
+      <div class="container contact-grid">
+        <div class="contact-info">
+          <p class="eyebrow">Get in Touch</p>
+          <h2 class="section-title" id="contact-heading">Connect</h2>
+          <p class="section-lead" id="contact-lead"></p>
+
+          <div class="contact-direct">
+            <span class="contact-direct__label">Email</span>
+            <div class="contact-email-row">
+              <a href="mailto:your-email@example.com" id="contact-email-link" class="contact-email">your-email@example.com</a>
+              <button type="button" id="copy-email-btn" class="btn btn--secondary btn--sm">Copy</button>
+            </div>
+            <span id="copy-feedback" class="copy-feedback" role="status" aria-live="polite"></span>
+          </div>
+
+          <p class="contact-note" id="contact-note"></p>
+          <div class="social-links" id="social-links" aria-label="Social links"></div>
+        </div>
+
+        <form id="contact-form" class="contact-form" novalidate>
+          <h3 class="contact-form__title">Compose a Note</h3>
+          <p class="contact-form__subtitle">Opens your email app with your message pre-filled — no third-party tracking.</p>
+
+          <div class="form-field">
+            <label for="sender-name">Your name</label>
+            <input type="text" id="sender-name" name="name" autocomplete="name" required placeholder="Alex" />
+          </div>
+
+          <div class="form-field">
+            <label for="sender-topic">Topic</label>
+            <select id="sender-topic" name="topic">
+              <option value="Just saying hello">Just saying hello</option>
+              <option value="Part-time advisory & mentoring">Part-time advisory &amp; mentoring</option>
+              <option value="Assistive technology & MND">Assistive technology &amp; MND</option>
+              <option value="Speaking or collaboration">Speaking or collaboration</option>
+            </select>
+          </div>
+
+          <div class="form-field">
+            <label for="sender-message">Message</label>
+            <textarea id="sender-message" name="message" rows="5" required placeholder="Write a short note..."></textarea>
+          </div>
+
+          <div class="form-actions">
+            <button type="submit" class="btn btn--primary">Open Email Draft</button>
+            <span id="form-feedback" class="form-feedback" role="status" aria-live="polite"></span>
+          </div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer no-print">
+    <div class="container footer-inner">
+      <div>
+        <p class="footer-brand" id="footer-brand">Ananth Subba</p>
+        <p class="footer-note" id="footer-note"></p>
+      </div>
+      <div class="footer-links">
+        <a href="#home" data-tab-link="home">Home</a>
+        <a href="#experience" data-tab-link="experience">Experience</a>
+        <a href="#journey" data-tab-link="journey">MND Journey</a>
+        <a href="#media" data-tab-link="media">Audio &amp; Video</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Sticky Mini-Player (appears smoothly when audio plays across tabs) -->
+  <aside id="mini-player" class="mini-player no-print" aria-label="Audio player" hidden>
+    <div class="container mini-player__inner">
+      <div class="mini-player__info">
+        <button type="button" id="mini-play-btn" class="player-circle-btn" aria-label="Pause audio">
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"></svg>
+        </button>
+        <div class="mini-player__meta">
+          <p class="mini-player__title" id="mini-title">Personal Audio Message</p>
+          <p class="mini-player__subtitle" id="mini-subtitle"></p>
+        </div>
+      </div>
+
+      <div class="mini-player__scrub">
+        <span class="time-label" id="mini-current-time">0:00</span>
+        <input type="range" id="mini-progress" class="audio-slider" min="0" max="100" value="0" aria-label="Seek audio position" />
+        <span class="time-label" id="mini-total-time">0:00</span>
+      </div>
+
+      <div class="mini-player__controls">
+        <button type="button" id="mini-back-btn" class="icon-btn" aria-label="Rewind 15 seconds">-15s</button>
+        <button type="button" id="mini-fwd-btn" class="icon-btn" aria-label="Forward 15 seconds">+15s</button>
+        <button type="button" id="mini-speed-btn" class="speed-btn" aria-label="Change playback speed">1×</button>
+        <button type="button" id="mini-close-btn" class="icon-btn icon-btn--close" aria-label="Close audio player">
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+            <line x1="6" y1="6" x2="18" y2="18"></line>
+            <line x1="18" y1="6" x2="6" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </aside>
+
+  <!-- Video Modal -->
+  <div id="video-modal" class="modal" role="dialog" aria-modal="true" aria-labelledby="video-modal-title" hidden>
+    <div class="modal__backdrop" data-close-modal="video-modal"></div>
+    <div class="modal__dialog modal__dialog--wide">
+      <div class="modal__header">
+        <div>
+          <p class="eyebrow" id="video-modal-meta"></p>
+          <h2 class="modal__title" id="video-modal-title">Video</h2>
+        </div>
+        <button type="button" class="icon-btn icon-btn--close" data-close-modal="video-modal" aria-label="Close video">
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+            <line x1="6" y1="6" x2="18" y2="18"></line>
+            <line x1="18" y1="6" x2="6" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+      <div class="modal__body">
+        <div id="video-player-container" class="video-embed-frame"></div>
+        <p id="video-modal-desc" class="modal__desc"></p>
+        <details class="transcript-box" open>
+          <summary>Read transcript</summary>
+          <p id="video-modal-transcript"></p>
+        </details>
+      </div>
+    </div>
+  </div>
+
+  <!-- Journal Reader Modal -->
+  <div id="journal-modal" class="modal" role="dialog" aria-modal="true" aria-labelledby="journal-modal-title" hidden>
+    <div class="modal__backdrop" data-close-modal="journal-modal"></div>
+    <div class="modal__dialog">
+      <div class="modal__header">
+        <div>
+          <p class="eyebrow" id="journal-modal-meta"></p>
+          <h2 class="modal__title" id="journal-modal-title">Journal Entry</h2>
+        </div>
+        <button type="button" class="icon-btn icon-btn--close" data-close-modal="journal-modal" aria-label="Close article">
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+            <line x1="6" y1="6" x2="18" y2="18"></line>
+            <line x1="18" y1="6" x2="6" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+      <div class="modal__body article-body" id="journal-modal-body"></div>
+    </div>
+  </div>
+
+  <div id="sr-announcer" class="sr-only" aria-live="polite" aria-atomic="true"></div>
+  <audio id="audio-element" preload="metadata"></audio>
+
+  <script src="data/content.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
