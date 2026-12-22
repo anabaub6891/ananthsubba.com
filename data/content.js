@@ -7,11 +7,8 @@
  *
  * Notes:
  * - Your uploaded Google Drive audio is saved locally at `media/welcome-audio.mp3`.
- * - Your headshot (`assets/ananth-subba.jpg`) was sourced from your public
- *   Singapore International Water Week (SIWW) speaker profile because LinkedIn
- *   blocks automated downloads without sign-in. You can replace that file
- *   anytime with your LinkedIn photo.
- * - Update `profile.email` with your preferred email address.
+ * - Your headshot (`assets/ananth-subba.jpg`) is cropped from your uploaded
+ *   portrait photo.
  * - Set `showTemplateBanner: false` once you finish any remaining edits.
  * ============================================================================
  */
@@ -33,8 +30,8 @@ window.SITE_CONTENT = {
     intro:
       "Technology entrepreneur and former CTO with 15+ years building embedded systems, wireless products, and cloud IoT platforms. Co-founded SpaceAge Labs (acquired by Gradiant in 2023). Diagnosed with MND/ALS in 2022 and quadriplegic since 2024, I continue to contribute using assistive eye-gaze technology (Tobii Dynavox).",
     statusNote: "Reach out via Email, LinkedIn, or Instagram for part-time advisory, mentoring, or MND community conversations.",
-    heroImage: "assets/ananth-subba.jpg",
-    heroImageAlt: "Portrait photo of Ananth Subba smiling warmly.",
+    heroImage: "assets/ananth-subba.jpg?v=2",
+    heroImageAlt: "Portrait photo of Ananth Subba.",
     email: "ananth.salsg@gmail.com",
     linkedinUrl:
       "https://www.linkedin.com/in/ananth-subba-20398b4b?utm_source=share_via&utm_content=profile&utm_medium=member_ios",

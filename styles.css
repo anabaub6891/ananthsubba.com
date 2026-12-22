@@ -2141,7 +2141,7 @@ body.has-mini-player {
   height: 112px;
   border-radius: 50%;
   object-fit: cover;
-  object-position: center 22%;
+  object-position: center;
   border: 2px solid var(--border-strong);
   box-shadow: var(--shadow-sm);
   flex-shrink: 0;
